@@ -1,0 +1,301 @@
+
+/* =================================
+   WEB PROJECT
+================================= */
+
+.web-project {
+    width: 100%;
+    /* min-height: 100vh; */
+    padding: 80px 5%;
+    box-sizing: border-box;
+    
+
+}
+
+
+/* 프로젝트 전체 레이아웃 */
+
+.project-layout {
+    width: 100%;
+    max-width: 1500px;
+    margin: 60px auto 0;
+
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 12%;
+}
+
+
+/* =================================
+   LEFT : PROJECT IMAGE
+================================= */
+
+.project-preview {
+    width: 100%;
+    min-width: 0;
+}
+
+.preview-image {
+    width: 100%;
+    height: 750px; 
+    position: relative;
+    overflow: hidden;
+}
+
+.preview-image > img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center top;
+}
+
+
+/* 이미지 위 버튼 영역 */
+
+.preview-buttons {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 35px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    z-index: 2;
+}
+
+
+/* a .preview-btn{color: #FFFFF7;} */
+/* 이미지 위 버튼 */
+
+.preview-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    /* background-color: #232323; */
+    padding: 13px 22px;
+    
+    text-decoration: none;
+    border: 1px solid currentColor;
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.preview-btn:hover {
+    transform: translateY(-5px);
+}
+
+
+/* =================================
+   RIGHT : PROJECT INFO
+================================= */
+
+.project-info {
+    width: 100%;
+    max-width: 550px;
+}
+
+
+/* 프로젝트 카테고리 */
+
+.project-category {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.project-category span {
+    font-size: 15px;
+}
+
+
+/* 프로젝트 제목 */
+
+.project-heading {
+    margin-bottom: 35px;
+    text-align: left;
+}
+
+.project-heading h2 {
+    font-size: 48px;
+    font-weight: 400;
+
+    margin-bottom: 15px;
+}
+
+.project-heading p {
+    font-size: 17px;
+}
+
+
+/* 프로젝트 개요 */
+
+.project-overview {
+    margin-bottom: 40px;
+}
+
+.project-overview h4 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.project-overview p {
+    font-size: 16px;
+    line-height: 1.7;
+    word-break: keep-all;
+}
+
+
+/* =================================
+   TOOLS
+================================= */
+
+.project-tools {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.tool-title {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.tool-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tool-list span {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 12px 18px;
+
+    border: 1px solid currentColor;
+
+    font-size: 14px;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+    .project-layout {
+        grid-template-columns: 1fr;
+        gap: 30px; /* 50px -> 30px 축소 */
+        margin-top: 30px;
+    }
+
+    .preview-image {
+        height: 450px; /* 600px -> 450px 축소 */
+    }
+
+    .project-info {
+        max-width: 100%;
+    }
+
+    .project-category {
+        margin-bottom: 12px;
+    }
+
+    .project-heading {
+        margin-bottom: 15px;
+    }
+
+    .project-heading h2 {
+        font-size: 32px;
+        margin-bottom: 8px;
+    }
+
+    .project-overview {
+        margin-bottom: 20px; /* 40px -> 20px 축소 */
+    }
+
+    .project-overview h4 {
+        margin-bottom: 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    .web-project {
+        padding: 30px 5%; /* 상하 여백 축소 */
+    }
+
+    .project-layout {
+        margin-top: 20px;
+        gap: 20px;
+    }
+
+    /* 이미지 높이를 화면 비율(vh)에 맞춰 유동적으로 축소 */
+    .preview-image {
+        height: 240px; 
+    }
+
+    .preview-buttons {
+        flex-direction: row; /* 세로 배치 대신 가로 배치로 높이 절약 */
+        bottom: 12px;
+        gap: 8px;
+    }
+
+    .preview-btn {
+        font-size: 11px;
+        padding: 8px 12px;
+        gap: 6px;
+    }
+
+    .project-category span {
+        font-size: 13px;
+    }
+
+    .project-heading h2 {
+        font-size: 26px; /* 36px -> 26px 축소 */
+    }
+
+    .project-heading p {
+        font-size: 14px;
+    }
+
+    .project-overview h4 {
+        font-size: 14px;
+    }
+
+    .project-overview p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    /* 사용 툴 영역 컴팩트하게 조정 */
+    .project-tools {
+        gap: 8px;
+    }
+
+    .tool-title {
+        font-size: 12px;
+    }
+
+    .tool-list {
+        gap: 6px;
+    }
+
+    .tool-list span {
+        padding: 6px 10px; /* 내부 여백 축소 */
+        font-size: 12px;
+    }
+}
+

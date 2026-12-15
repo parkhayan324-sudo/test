@@ -1,0 +1,986 @@
+/* 포인트 폰트 */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap');
+
+/* 폰트어썸 */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css');
+
+/* 폰트연결*/
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.17.0/fonts/paperlogy/Paperlogy-1Thin.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.17.0/fonts/paperlogy/Paperlogy-5Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* -----------------------------------------
+   01. PAGE BASE
+----------------------------------------- */
+
+.graphic-page {
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 60px;
+    /* fixed header 높이만큼 */
+    background-color: #FFFFF7;
+    color: #1D1D1B;
+    font-family: 'Paperozi', sans-serif;
+    overflow: hidden;
+}
+
+.graphic-page *,
+.graphic-page *::before,
+.graphic-page *::after {
+    box-sizing: border-box;
+}
+
+.graphic-page img {
+    width: 100%;
+    display: block;
+}
+
+
+/*
+   02. GRAPHIC INTRO
+
+ */
+
+.graphic-intro {
+    display: none;
+}
+
+
+/* -----------------------------------------
+   03. PROJECTS WRAPPER
+----------------------------------------- */
+
+.graphic-projects {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 110px 30px 130px;
+}
+
+.project-heading {
+    width: 100%;
+    margin-bottom: 48px;
+    text-align: center;
+}
+
+.project-heading h2 {
+    margin: 0;
+    color: #1D1D1B;
+    font-family: 'Paperozi', sans-serif;
+    font-size: clamp(48px, 6vw, 76px);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+
+
+}
+
+.project-heading p {
+    margin-top: 14px;
+    color: #77776F;
+    font-size: 14px;
+    line-height: 1.6;
+
+}
+
+
+/* -----------------------------------------
+   04. PROJECT CATEGORY TABS
+----------------------------------------- */
+
+.project-tabs {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin: 0 0 30px;
+    padding: 0 0 12px;
+    border-bottom: 1px solid #666666;
+}
+
+.project-tabs .tab {
+    display: inline-flex;
+    align-items: center;
+    color: #92928B;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 1.4;
+    transition: color 0.25s ease;
+  
+    text-transform: capitalize;
+}
+
+.project-tabs .tab:hover,
+.project-tabs .tab.active {
+    color: #1D1D1B;
+}
+
+.project-tabs .tab.active {
+    font-weight: 600;
+}
+
+
+/* -----------------------------------------
+   05. CATEGORY SECTION
+----------------------------------------- */
+
+.graphic-category {
+    width: 100%;
+     margin: 0 0 48px; 
+     scroll-margin-top: 90px;
+
+
+}
+
+.category-title {
+    width: 100%;
+    min-height: 32px;
+    
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+
+    padding: 0 0 10px;
+    margin-bottom: 0;
+
+    border-bottom: 1px solid #BDBDB4;
+}
+
+.category-title>div {
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+}
+
+.category-number {
+    color: #92928B;
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+
+}
+
+.category-title h3 {
+    margin: 0;
+    color: #1D1D1B;
+    font-family: 'Paperozi', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.4;
+
+}
+
+.category-title>p {
+    margin: 0;
+    color: #77776F;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+
+/* 
+   06. THREE-COLUMN GRAPHIC GRID
+   와이어프레임처럼 카드 3개를 한 테두리 안에 배치
+ */
+
+.graphic-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border: 1px solid #9E9E94;
+    background-color: #FFFFF7;
+ 
+}
+
+
+
+.graphic-card {
+    
+    min-width: 0;
+    padding: 14px 13px 13px;
+    
+    border-right: 1px solid #D0D0C7;
+    background-color: #FFFFF7;
+
+    transition: background-color 0.25s ease;
+}
+
+.graphic-card:last-child {
+    border-right: 0;
+}
+
+.card-link {
+    display: block;
+    width: 100%;
+    color: #1D1D1B;
+}
+
+.card-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1.45 / 1;
+    overflow: hidden;
+    background-color: #D9D9D9;
+}
+
+
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.45s ease;
+}
+
+
+/* 이미지 번호 */
+
+.image-number {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+
+    min-width: 24px;
+    height: 18px;
+    padding: 0 5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid #D0D0C7;
+    border-radius: 20px;
+
+    background-color: #FFFFF7;
+    color: #1D1D1B;
+    font-size: 8px;
+    line-height: 1;
+}
+
+
+
+.card-image .btn-group{
+    position: absolute;
+    bottom: 20px;
+    left: 50px;
+    transform: translateX(50%);
+    min-width: 26px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    line-height: 1;
+    border: 10px solid red;
+  
+
+}
+
+.card-image .btn-group .btn2
+{ font-size: 16px;
+color: #FFFFF7;
+background-color: #1D1D1B;
+margin: 0 5px;
+}
+
+/* 카드 설명 */
+
+.card-info {
+    padding-top: 10px;
+    
+}
+
+.card-info h4 {
+    margin: 0 0 5px;
+    color: #1D1D1B;
+    font-family: 'Paperozi', sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.45;
+}
+
+.card-info p {
+    margin-bottom: 20px;
+    padding: auto;
+    color: #666666;
+    font-size: 14px;
+    font-weight: 300;
+    border: 2px solid red;
+}
+
+
+/* 카드 호버 */
+
+.graphic-card:hover {
+    background-color: #F2F2EA;
+}
+
+.graphic-card:hover .card-image img {
+    transform: scale(1.035);
+}
+
+
+/* -----------------------------------------
+   07. OPTIONAL WEB PROJECT GRID
+   index와 분리된 graphic 페이지에 웹 프로젝트
+   목록도 추가할 경우 사용할 수 있는 스타일
+----------------------------------------- */
+
+.web-project-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 14px;
+    row-gap: 24px;
+    margin-bottom: 70px;
+}
+
+.web-project-card {
+    min-width: 0;
+}
+
+.web-project-card .card-image {
+    aspect-ratio: 1.45 / 1;
+    background-color: #D9D9D9;
+}
+
+.web-project-card .card-info {
+    padding-top: 12px;
+}
+
+.web-project-card .card-info h4 {
+    font-size: 13px;
+}
+
+.web-project-card .card-info p {
+    font-size: 11px;
+}
+
+
+/* -----------------------------------------
+   08. FOOTER
+----------------------------------------- */
+
+.graphic-footer {
+    width: 100%;
+    min-height: 70px;
+    padding: 20px max(30px, calc((100% - 1060px) / 2));
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: #1D1D1B;
+    color: #FFFFF7;
+}
+
+.graphic-footer p {
+    margin: 0;
+    color: #E7E7DD;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.graphic-footer .top-button {
+    color: #FFFFF7;
+    font-size: 10px;
+    transition: opacity 0.25s ease;
+}
+
+.graphic-footer .top-button:hover {
+    opacity: 0.6;
+}
+
+
+/* -----------------------------------------
+   09. TABLET
+----------------------------------------- */
+
+@media (max-width: 900px) {
+
+    .graphic-projects {
+        width: 90%;
+        padding: 90px 0 100px;
+    }
+
+    .project-heading {
+        margin-bottom: 42px;
+    }
+
+    .graphic-category {
+        margin-bottom: 42px;
+    }
+
+    .graphic-card {
+        padding: 10px;
+    }
+
+    .card-info h4 {
+        font-size: 10px;
+    }
+
+    .card-info p {
+        font-size: 9px;
+    }
+}
+
+
+/* -----------------------------------------
+   10. MOBILE
+----------------------------------------- */
+
+@media (max-width: 600px) {
+
+    .graphic-page {
+        padding-top: 45px;
+    }
+
+    .graphic-projects {
+        width: 88%;
+        padding: 65px 0 75px;
+    }
+
+    .project-heading {
+        margin-bottom: 35px;
+    }
+
+    .project-heading h2 {
+        font-size: 48px;
+    }
+
+    .project-heading p {
+        font-size: 11px;
+    }
+
+    .project-tabs {
+        gap: 16px;
+        margin-bottom: 25px;
+    }
+
+    .project-tabs .tab {
+        font-size: 11px;
+    }
+
+    .graphic-category {
+        margin-bottom: 35px;
+    }
+
+    .category-title {
+        min-height: 30px;
+        padding-bottom: 8px;
+    }
+
+    .category-title h3 {
+        font-size: 13px;
+    }
+
+    .category-title>p {
+        font-size: 9px;
+    }
+
+    /* 모바일에서도 와이어프레임의 3열 카드 유지 */
+    .graphic-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .graphic-card {
+        padding: 6px;
+    }
+
+    .card-image {
+        aspect-ratio: 1 / 1;
+    }
+
+    .card-image .btn-group{
+       left: 50%;
+       bottom: 50%;
+       gap: 5px;
+       display: grid;
+       grid-template-columns: 1fr;
+       transform: translate(-50%, -50%);
+       
+       
+        
+    }
+
+     .card-image .btn-group .btn2{
+        font-size: 10px;
+        text-wrap: nowrap;
+        
+        
+    
+
+     }
+
+    .card-info {
+        padding-top: 7px;
+    }
+
+    .card-info h4 {
+        font-size: 8px;
+        margin-bottom: 3px;
+    }
+
+    .card-info .btn-group {display: grid; grid-template-columns: 1fr; justify-content: center;}
+
+    .card-info .btn-group .btn2{
+        text-wrap: nowrap; font-size: 11px; 
+        border-radius: 0%;}
+
+    .card-info p {
+        font-size: 7px;
+        line-height: 1.35;
+    }
+
+    .web-project-grid {
+        column-gap: 9px;
+        row-gap: 18px;
+    }
+
+    .web-project-card .card-info h4 {
+        font-size: 9px;
+    }
+
+    .web-project-card .card-info p {
+        font-size: 8px;
+    }
+
+    .graphic-footer {
+        min-height: 60px;
+        padding: 15px 6%;
+    }
+
+    .graphic-footer p,
+    .graphic-footer .top-button {
+        font-size: 8px;
+    }
+}
+
+
+
+/* =========================
+   DETAIL PAGE POPUP
+========================= */
+
+/* 팝업 전체 */
+.detail-popup {
+    display: none;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    background: #fff;
+
+    z-index: 9999;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+/* 팝업 상단 */
+.popup-header {
+    position: sticky;
+    top: 0;
+
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 5%;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    z-index: 10;
+}
+
+
+/* 팝업 제목 */
+.popup-header p {
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+
+/* 닫기 버튼 */
+.popup-close {
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    background: none;
+
+    font-size: 28px;
+
+    cursor: pointer;
+}
+
+
+/* 상세페이지 이미지 영역 */
+.popup-content {
+    width: 100%;
+    max-width: 1000px;
+
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+
+/* 전체 상세페이지 이미지 */
+.popup-content img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    margin: 0 auto;
+}
+
+
+
+/* =========================
+   BANNER POPUP
+========================= */
+
+.banner-popup {
+    display: none;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    background: rgba(0, 0, 0, 0.9);
+
+    z-index: 10000;
+
+    overflow: hidden;
+}
+
+
+/* 상단 헤더 */
+.banner-popup-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 5%;
+
+    background: rgba(0, 0, 0, 0.5);
+
+    z-index: 10;
+}
+
+
+.banner-popup-header p {
+    color: #fff;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+
+/* 닫기 버튼 */
+.banner-popup-close {
+    border: none;
+    background: none;
+
+    color: #fff;
+    font-size: 28px;
+
+    cursor: pointer;
+}
+
+
+/* 이미지 영역 */
+.banner-popup-content {
+    position: relative;
+
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 90px 100px 40px;
+}
+
+
+/* 배너 이미지 */
+.banner-popup-content img {
+    display: block;
+
+    max-width: 100%;
+    max-height: 100%;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+/* 좌우 버튼 공통 */
+.banner-prev,
+.banner-next {
+    position: absolute;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 55px;
+    height: 55px;
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    color: #fff;
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    z-index: 5;
+}
+
+
+.banner-prev {
+    left: 30px;
+}
+
+
+.banner-next {
+    right: 30px;
+}
+
+
+/* 버튼 호버 */
+.banner-prev:hover,
+.banner-next:hover {
+    background: #fff;
+    color: #222;
+}
+
+
+/* 모바일 */
+@media (max-width: 700px) {
+
+    .banner-popup-content {
+        padding: 90px 55px 30px;
+    }
+
+    .banner-prev,
+    .banner-next {
+        width: 38px;
+        height: 38px;
+
+        font-size: 14px;
+    }
+
+    .banner-prev {
+        left: 8px;
+    }
+
+    .banner-next {
+        right: 8px;
+    }
+
+}
+
+
+
+
+/* =========================
+   SNS EVENT POPUP
+========================= */
+
+.sns-popup {
+    display: none;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    background: rgba(0, 0, 0, 0.9);
+
+    z-index: 10001;
+
+    overflow: hidden;
+}
+
+
+/* 상단 */
+.sns-popup-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 5%;
+
+    background: rgba(0, 0, 0, 0.5);
+
+    z-index: 10;
+}
+
+
+.sns-popup-header p {
+    color: #fff;
+
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+
+/* 닫기 버튼 */
+.sns-popup-close {
+    border: none;
+    background: none;
+
+    color: #fff;
+    font-size: 28px;
+
+    cursor: pointer;
+}
+
+
+/* 이미지 영역 */
+.sns-popup-content {
+    position: relative;
+
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 90px 100px 40px;
+}
+
+
+/* 이미지 */
+.sns-popup-content img {
+    display: block;
+
+    max-width: 100%;
+    max-height: 100%;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+/* 좌우 버튼 */
+.sns-prev,
+.sns-next {
+    position: absolute;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 55px;
+    height: 55px;
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    color: #fff;
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    z-index: 5;
+}
+
+
+.sns-prev {
+    left: 30px;
+}
+
+
+.sns-next {
+    right: 30px;
+}
+
+
+.sns-prev:hover,
+.sns-next:hover {
+    background: #fff;
+    color: #222;
+}
+
+
+/* 모바일 */
+@media (max-width: 700px) {
+
+    .sns-popup-content {
+        padding: 90px 55px 30px;
+    }
+
+    .sns-prev,
+    .sns-next {
+        width: 38px;
+        height: 38px;
+
+        font-size: 14px;
+    }
+
+    .sns-prev {
+        left: 8px;
+    }
+
+    .sns-next {
+        right: 8px;
+    }
+
+}

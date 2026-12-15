@@ -1,0 +1,296 @@
+/* 기본값리셋 */
+* {
+    position: relative;
+    padding: 0;
+    margin: 0;
+    
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    display: inline-flex;
+    color: inherit;
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+body {
+    text-transform: capitalize;
+    font-family: 'Paperozi', sans-serif;
+    background-color: #FCF9F2;
+}
+
+
+h1 {
+    font-size: 90px;
+    font-weight: 100;
+    font-family: "Playfair Display", serif;
+    color: #1D1D1B;
+}
+
+h1 b {
+    font-weight: 800;
+
+}
+
+h2 {
+    font-size: 70px;
+    font-weight: 100;
+    text-transform: uppercase;
+}
+
+h6 {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+p {
+    font-size: 14px;
+    line-height: 22px;
+    opacity: 0.9;
+    font-weight: 100;
+
+}
+
+.btn1{
+    padding: 15px 20px;
+    border-radius: 40px;
+    background-color: #1b1b1b;
+    color: #FFFFF7;
+    text-align: center;
+    
+}
+
+
+.btn2{border: 1px solid #666666; background-color: #FCF9F2; color: #1b1b1b; border-radius: 40px; text-align: center;  padding: 15px 20px; font-size: 14px;}
+
+.btn-group{display: flex; gap: 5px;}
+
+button {
+
+/* 버튼 기본 효과 제거 */
+    border: none;
+  outline: none;
+  box-shadow: none;
+  appearance: none;
+}
+
+
+
+/* 헤더 */
+
+/* 기본 초기화 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    height: 60px;
+    background-color: #1D1D1B;
+    color: #FFFFF7;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    
+}
+
+
+/* 로고 */
+
+.header .logo a {
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+
+/* 오른쪽 메뉴 */
+
+.header .nav {
+    height: 100%;
+}
+
+.header .menu {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 30px;
+}
+
+
+/* 상단 메뉴 */
+
+.header .menu-item {
+    height: 100%;
+    display: flex;
+    align-items: center;
+
+    position: relative;
+}
+
+.header .menu-item > a,
+.header .menu-title {
+    color: #FFFFF7;
+    font-size: 14px;
+    font-weight: 400;
+
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+
+/* 마우스 올렸을 때 */
+
+.header .menu-item > a:hover,
+.header .menu-title:hover {
+    color: #FFFFF7;
+}
+
+
+/* 하위 메뉴 */
+
+.header .submenu {
+    position: absolute;
+
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 110px;
+    background-color: #1D1D1B;
+    display: none;
+    flex-direction: column;
+    padding: 10px 0;
+}
+
+
+/* JS로 active가 추가되면 나타남 */
+
+.header .has-submenu.active .submenu {
+    display: flex;
+}
+
+
+/* 하위 메뉴 목록 */
+
+.header .submenu li {
+    width: 100%;
+}
+
+.header .submenu a {
+    display: block;
+    padding: 8px 12px;
+    color: #1D1D1B;
+    font-size: 14px;
+    line-height: 1.2;
+
+    transition: 0.2s;
+}
+
+
+/* 하위 메뉴 호버 */
+
+.header .submenu a:hover {
+    background-color: #FFFFF7;
+    color: #1D1D1B;
+}
+
+  @media (max-width: 600px) {
+
+            .header {
+                height: 45px;
+                padding: 0 12px;
+            }
+
+            .header .logo a {
+                font-size: 15px;
+            }
+
+            .header .menu {
+                gap: 10px;
+            }
+
+            .header .menu-item>a {
+                font-size: 9px;
+            }}
+
+
+
+/* 
+
+
+        .header {
+            width: 100%;
+            height: 60px;
+            padding: 0 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            background: #1D1D1B;
+            color: #FFFFF7;
+        }
+
+        .header .logo a {
+            font-family: 'DM Serif Display', serif;
+            font-size: 19px;
+            color: #FFFFF7;
+        }
+
+        .header .nav {
+            height: 100%;
+        }
+
+        .header .menu {
+            height: 100%;
+            display: flex;
+            align-items: center;
+            gap: clamp(15px, 4vw, 55px);
+        }
+
+        .header .menu-item {
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+
+        .header .menu-item>a {
+            font-size: 14px;
+            color: #FFFFF7;
+            transition: 0.3s;
+        }
+
+        .header .menu-item>a:hover {
+            color: #BDBDB2;
+        }
+*/
